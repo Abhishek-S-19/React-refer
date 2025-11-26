@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="jest tests" tests="4" failures="0" errors="0" time="14.327">
+  <testsuite name="PatientForm" errors="0" failures="0" skipped="0" timestamp="2025-07-17T07:32:56" time="6.849" tests="4">
+    <testcase classname="PatientForm Verify form submission with all valid inputs" name="PatientForm Verify form submission with all valid inputs" time="0.081">
+    </testcase>
+    <testcase classname="PatientForm Verify form submission with empty mandatory fields" name="PatientForm Verify form submission with empty mandatory fields" time="0.019">
+    </testcase>
+    <testcase classname="PatientForm Check that the date of birth is not a future date" name="PatientForm Check that the date of birth is not a future date" time="0.015">
+    </testcase>
+    <testcase classname="PatientForm Ensure proper error messages are displayed for both valid and invalid data entries" name="PatientForm Ensure proper error messages are displayed for both valid and invalid data entries" time="0.021">
+    </testcase>
+  </testsuite>
+</testsuites>

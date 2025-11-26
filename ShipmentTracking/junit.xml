@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="jest tests" tests="3" failures="0" errors="0" time="1.562">
+  <testsuite name="undefined" errors="0" failures="0" skipped="0" timestamp="2025-07-07T18:14:26" time="1.166" tests="3">
+    <testcase classname=" Empty Form Submission" name=" Empty Form Submission" time="0.049">
+    </testcase>
+    <testcase classname=" Invalid Sender and Receiver" name=" Invalid Sender and Receiver" time="0.019">
+    </testcase>
+    <testcase classname=" Valid Form Submission" name=" Valid Form Submission" time="0.171">
+    </testcase>
+  </testsuite>
+</testsuites>

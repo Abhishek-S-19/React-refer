@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="jest tests" tests="3" failures="0" errors="0" time="11.131">
+  <testsuite name="undefined" errors="0" failures="0" skipped="0" timestamp="2025-07-17T12:05:23" time="5.713" tests="3">
+    <testcase classname=" displays temperature in selected format" name=" displays temperature in selected format" time="0.042">
+    </testcase>
+    <testcase classname=" updates temperature when input is changed" name=" updates temperature when input is changed" time="0.007">
+    </testcase>
+    <testcase classname=" temperatureFunction correctly converts temperature" name=" temperatureFunction correctly converts temperature" time="0.001">
+    </testcase>
+  </testsuite>
+</testsuites>

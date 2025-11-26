@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="jest tests" tests="4" failures="0" errors="0" time="15.617">
+  <testsuite name="PropertyDetail component" errors="0" failures="0" skipped="0" timestamp="2025-07-18T05:33:32" time="7.898" tests="4">
+    <testcase classname="PropertyDetail component renders property details when data is fetched successfully" name="PropertyDetail component renders property details when data is fetched successfully" time="0.148">
+    </testcase>
+    <testcase classname="PropertyDetail component displays error message when data fetching fails" name="PropertyDetail component displays error message when data fetching fails" time="0.024">
+    </testcase>
+    <testcase classname="PropertyList component renders list of properties when data is fetched successfully" name="PropertyList component renders list of properties when data is fetched successfully" time="0.622">
+    </testcase>
+    <testcase classname="PropertyList component displays error message when data fetching fails" name="PropertyList component displays error message when data fetching fails" time="0.006">
+    </testcase>
+  </testsuite>
+</testsuites>

@@ -1,0 +1,19 @@
+{
+    "sales" : [
+        {
+            "buyerName" : "John Smith",
+            "saleTotal" : 1000,
+            "creditCard" : true
+        },
+        {
+            "buyerName" : "Mike Ryan",
+            "saleTotal" : 5000,
+            "creditCard" : false
+        },
+        {
+            "buyerName" : "Loron Chaun",
+            "saleTotal" : 34000,
+            "creditCard" : false
+        }
+    ]
+}

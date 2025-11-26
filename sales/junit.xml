@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="jest tests" tests="7" failures="0" errors="0" time="8.297">
+  <testsuite name="Sales Utils" errors="0" failures="0" skipped="0" timestamp="2025-07-17T09:48:44" time="3.599" tests="7">
+    <testcase classname="Sales Utils calculateTotalSales should return the correct total sales" name="Sales Utils calculateTotalSales should return the correct total sales" time="0.002">
+    </testcase>
+    <testcase classname="Sales Utils calculateTotalSales should return 0 for empty sales array" name="Sales Utils calculateTotalSales should return 0 for empty sales array" time="0">
+    </testcase>
+    <testcase classname="Sales Utils calculateTotalCashSale should return the correct total cash sales" name="Sales Utils calculateTotalCashSale should return the correct total cash sales" time="0">
+    </testcase>
+    <testcase classname="Sales Utils calculateTotalCashSale should return 0 for no cash sales" name="Sales Utils calculateTotalCashSale should return 0 for no cash sales" time="0.001">
+    </testcase>
+    <testcase classname="Sales Utils calculateTotalCreditSale should return the correct total credit sales" name="Sales Utils calculateTotalCreditSale should return the correct total credit sales" time="0">
+    </testcase>
+    <testcase classname="Sales Utils calculateTotalCreditSale should return 0 for no credit sales" name="Sales Utils calculateTotalCreditSale should return 0 for no credit sales" time="0">
+    </testcase>
+    <testcase classname="Sales Utils calculateBuyerWithMostSale should return the buyer with the most sales" name="Sales Utils calculateBuyerWithMostSale should return the buyer with the most sales" time="0.001">
+    </testcase>
+  </testsuite>
+</testsuites>

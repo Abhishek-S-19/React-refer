@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="jest tests" tests="5" failures="0" errors="0" time="15.384">
+  <testsuite name="undefined" errors="0" failures="0" skipped="0" timestamp="2025-07-17T07:00:26" time="7.624" tests="5">
+    <testcase classname=" renders initial list of locations correctly" name=" renders initial list of locations correctly" time="0.461">
+    </testcase>
+    <testcase classname=" adds new location to the list" name=" adds new location to the list" time="0.08">
+    </testcase>
+    <testcase classname=" removes location from the list" name=" removes location from the list" time="0.021">
+    </testcase>
+    <testcase classname=" does not add duplicate locations" name=" does not add duplicate locations" time="0.016">
+    </testcase>
+    <testcase classname=" logs message to console on props change" name=" logs message to console on props change" time="0.029">
+    </testcase>
+  </testsuite>
+</testsuites>
